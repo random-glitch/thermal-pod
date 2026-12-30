@@ -1,0 +1,13 @@
+# User unit for the pod recorder: ~/.config/systemd/user/podrec.service on the Pi (see deploy/install-podrec.sh).
+# Restart=always because a recorder that died in the air must come back by itself; podrec closes a session cleanly on SIGTERM.
+[Unit]
+Description=Thermal pod recorder (BLE control + session HTTP view)
+
+[Service]
+WorkingDirectory=%h/thermal-pod
+ExecStart=/usr/bin/python3 podrec/podrec.py --serve
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,8 @@
+// Let podrec (user pi, group netdev) switch the Wi-Fi radio off/on when the tablet asks over BLE.
+// Install: sudo cp deploy/50-podrec-wifi.rules /etc/polkit-1/rules.d/
+polkit.addRule(function(action, subject) {
+    if (action.id == "org.freedesktop.NetworkManager.enable-disable-wifi" &&
+        subject.isInGroup("netdev")) {
+        return polkit.Result.YES;
+    }
+});

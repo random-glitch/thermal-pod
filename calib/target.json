@@ -1,0 +1,20 @@
+{
+  "kind": "asymmetric_circles",
+  "pattern_size": [
+    4,
+    9
+  ],
+  "spacing_mm": 18.0,
+  "hole_diameter_mm": 13.5,
+  "plate_mm": [
+    163.5,
+    181.5,
+    1.6
+  ],
+  "thermal_blob": "bright",
+  "rgb_blob": "dark",
+  "measured_row_span_mm": null,
+  "nominal_row_span_mm": 108.0,
+  "measured_col_span_mm": null,
+  "nominal_col_span_mm": 144.0
+}
